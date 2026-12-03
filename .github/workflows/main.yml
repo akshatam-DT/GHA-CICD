@@ -82,3 +82,6 @@ jobs:
           kubectl rollout status deployment/app-fe-deployment -n xora-cicd
 
 
+
+
+
